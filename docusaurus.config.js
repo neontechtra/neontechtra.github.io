@@ -11,12 +11,11 @@ const config = {
   favicon: 'img/neontechtra.jpg',
 
   // Set the production url of your site here
-  url: 'https://neontechtra.github.io',
+  url: 'https://neontechtra.dev',
   baseUrl: '/',
   organizationName: 'neontechtra',
   projectName: 'neontechtra.github.io',
   trailingSlash: false,
-  deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
